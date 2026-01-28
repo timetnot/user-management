@@ -1,0 +1,222 @@
+export const mockUsers = [
+  {
+    id: 1,
+    role: 'Администратор',
+    name: 'Иванов Иван Иванович',
+    login: 'ivanov',
+    position: 'Главный менеджер',
+    contacts: 'Контакты 1',
+    email: 'ivanov@example.com',
+    phone: '+7 (999) 123-45-67',
+    city: 'Москва'
+  },
+  {
+    id: 2,
+    role: 'Пользователь',
+    name: 'Петров Петр Петрович',
+    login: 'petrov',
+    position: 'Младший специалист',
+    contacts: 'Контакты 2',
+    email: 'petrov@example.com',
+    phone: '+7 (999) 234-56-78',
+    city: 'Санкт-Петербург'
+  },
+  {
+    id: 3,
+    role: 'Менеджер',
+    name: 'Сидоров Сидор Сидорович',
+    login: 'sidorov',
+    position: 'Старший менеджер',
+    contacts: 'Контакты 3',
+    email: 'sidorov@example.com',
+    phone: '+7 (999) 345-67-89',
+    city: 'Новосибирск'
+  },
+  {
+    id: 4,
+    role: 'Пользователь',
+    name: 'Козлов Константин Дмитриевич',
+    login: 'kozlov',
+    position: 'Специалист',
+    contacts: 'Контакты 4',
+    email: 'kozlov@example.com',
+    phone: '+7 (999) 456-78-90',
+    city: 'Екатеринбург'
+  },
+  {
+    id: 5,
+    role: 'Администратор',
+    name: 'Новиков Николай Викторович',
+    login: 'novikov',
+    position: 'Технический директор',
+    contacts: 'Контакты 5',
+    email: 'novikov@example.com',
+    phone: '+7 (999) 567-89-01',
+    city: 'Казань'
+  },
+  {
+    id: 6,
+    role: 'Менеджер',
+    name: 'Морозова Мария Александровна',
+    login: 'morozova',
+    position: 'Руководитель отдела',
+    contacts: 'Контакты 6',
+    email: 'morozova@example.com',
+    phone: '+7 (999) 678-90-12',
+    city: 'Нижний Новгород'
+  },
+  {
+    id: 7,
+    role: 'Пользователь',
+    name: 'Волков Владимир Сергеевич',
+    login: 'volkov',
+    position: 'Аналитик',
+    contacts: 'Контакты 7',
+    email: 'volkov@example.com',
+    phone: '+7 (999) 789-01-23',
+    city: 'Челябинск'
+  },
+  {
+    id: 8,
+    role: 'Менеджер',
+    name: 'Захарова Зоя Игоревна',
+    login: 'zakharova',
+    position: 'Менеджер проектов',
+    contacts: 'Контакты 8',
+    email: 'zakharova@example.com',
+    phone: '+7 (999) 890-12-34',
+    city: 'Самара'
+  },
+  {
+    id: 9,
+    role: 'Пользователь',
+    name: 'Борисов Борис Анатольевич',
+    login: 'borisov',
+    position: 'Разработчик',
+    contacts: 'Контакты 9',
+    email: 'borisov@example.com',
+    phone: '+7 (999) 901-23-45',
+    city: 'Ростов-на-Дону'
+  },
+  {
+    id: 10,
+    role: 'Администратор',
+    name: 'Алексеева Александра Михайловна',
+    login: 'alekseeva',
+    position: 'HR-менеджер',
+    contacts: 'Контакты 10',
+    email: 'alekseeva@example.com',
+    phone: '+7 (999) 012-34-56',
+    city: 'Уфа'
+  },
+  {
+    id: 11,
+    role: 'Пользователь',
+    name: 'Дмитриев Дмитрий Павлович',
+    login: 'dmitriev',
+    position: 'Тестировщик',
+    contacts: 'Контакты 11',
+    email: 'dmitriev@example.com',
+    phone: '+7 (999) 123-45-67',
+    city: 'Красноярск'
+  },
+  {
+    id: 12,
+    role: 'Менеджер',
+    name: 'Егорова Егорова Викторовна',
+    login: 'egorova',
+    position: 'Маркетолог',
+    contacts: 'Контакты 12',
+    email: 'egorova@example.com',
+    phone: '+7 (999) 234-56-78',
+    city: 'Пермь'
+  },
+  {
+    id: 13,
+    role: 'Пользователь',
+    name: 'Жуков Жук Артемович',
+    login: 'zhukov',
+    position: 'Дизайнер',
+    contacts: 'Контакты 13',
+    email: 'zhukov@example.com',
+    phone: '+7 (999) 345-67-89',
+    city: 'Воронеж'
+  },
+  {
+    id: 14,
+    role: 'Администратор',
+    name: 'Ильина Ирина Олеговна',
+    login: 'ilina',
+    position: 'Финансовый директор',
+    contacts: 'Контакты 14',
+    email: 'ilina@example.com',
+    phone: '+7 (999) 456-78-90',
+    city: 'Волгоград'
+  },
+  {
+    id: 15,
+    role: 'Пользователь',
+    name: 'Кузнецов Кузьма Романович',
+    login: 'kuznetsov',
+    position: 'Консультант',
+    contacts: 'Контакты 15',
+    email: 'kuznetsov@example.com',
+    phone: '+7 (999) 567-89-01',
+    city: 'Краснодар'
+  },
+  {
+    id: 16,
+    role: 'Менеджер',
+    name: 'Лебедева Лариса Ивановна',
+    login: 'lebedeva',
+    position: 'Бренд-менеджер',
+    contacts: 'Контакты 16',
+    email: 'lebedeva@example.com',
+    phone: '+7 (999) 678-90-12',
+    city: 'Саратов'
+  },
+  {
+    id: 17,
+    role: 'Пользователь',
+    name: 'Макаров Макар Степанович',
+    login: 'makarov',
+    position: 'Логист',
+    contacts: 'Контакты 17',
+    email: 'makarov@example.com',
+    phone: '+7 (999) 789-01-23',
+    city: 'Тольятти'
+  },
+  {
+    id: 18,
+    role: 'Администратор',
+    name: 'Николаев Никита Андреевич',
+    login: 'nikolaev',
+    position: 'IT-директор',
+    contacts: 'Контакты 18',
+    email: 'nikolaev@example.com',
+    phone: '+7 (999) 890-12-34',
+    city: 'Ижевск'
+  },
+  {
+    id: 19,
+    role: 'Пользователь',
+    name: 'Орлова Ольга Сергеевна',
+    login: 'orlova',
+    position: 'Бухгалтер',
+    contacts: 'Контакты 19',
+    email: 'orlova@example.com',
+    phone: '+7 (999) 901-23-45',
+    city: 'Ярославль'
+  },
+  {
+    id: 20,
+    role: 'Менеджер',
+    name: 'Павлов Павел Дмитриевич',
+    login: 'pavlov',
+    position: 'Продажи',
+    contacts: 'Контакты 20',
+    email: 'pavlov@example.com',
+    phone: '+7 (999) 012-34-56',
+    city: 'Тюмень'
+  }
+];
